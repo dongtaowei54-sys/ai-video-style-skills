@@ -1,0 +1,102 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 25,
+  "audio": "./work_assets/voice.mp3",
+  "assets_dir": "./work_assets/png",
+  "bgs_dir": "./work_assets/raw/bgs",
+  "watermark": "你的频道名",
+  "mouth_configs": {
+    "char_host": [0.500, 0.455, 0.115],
+    "char_a_idle": [0.495, 0.458, 0.110],
+    "char_b_idle": [0.500, 0.483, 0.110],
+    "char_vendor_idle": [0.495, 0.468, 0.125]
+  },
+  "subtitles": [
+    {"start": 0.00, "end": 1.60, "text": "你以为古代没有冰棍？"},
+    {"start": 1.60, "end": 3.00, "text": "夏天照样吃得飞起"},
+    {"start": 3.00, "end": 5.20, "text": "大热天两个古人逛集市"},
+    {"start": 5.20, "end": 7.00, "text": "路边摊喊得震天响"},
+    {"start": 7.00, "end": 9.00, "text": "这可是正宗冰镇甜饮"},
+    {"start": 9.00, "end": 11.20, "text": "店里至少要卖二十文"},
+    {"start": 11.20, "end": 13.00, "text": "今天我只要八文"},
+    {"start": 13.00, "end": 15.20, "text": "里面是怎么做出来的？"},
+    {"start": 15.20, "end": 17.50, "text": "先放进冰窖存下的碎冰"},
+    {"start": 17.50, "end": 20.00, "text": "再浇上满满一勺果汁"},
+    {"start": 20.00, "end": 22.00, "text": "关注我下期继续拆解"}
+  ],
+  "scenes": [
+    {
+      "start": 0.00,
+      "end": 3.00,
+      "bg": {"type": "image", "src": "bg_street.jpg"},
+      "banner": {"text": "古代冷饮", "style": "tilt_title", "y": 0.14},
+      "layers": [
+        {"src": "char_host.png", "x": 0.50, "y": 0.44, "width": 640, "anim": "talk", "pop": true},
+        {"src": "prop_table_food.png", "x": 0.50, "y": 0.815, "width": 1180, "anim": "sparkle"}
+      ]
+    },
+    {
+      "start": 3.00,
+      "end": 7.00,
+      "bg": {"type": "scroll_h", "src": "bg_market_scroll.jpg", "speed": 240},
+      "layers": [
+        {"src": "char_a_walk.png", "x": 0.28, "y": 0.565, "width": 510, "anim": "walk", "phase": 0.0},
+        {"src": "char_b_walk.png", "x": 0.72, "y": 0.560, "width": 520, "anim": "walk", "phase": 0.16}
+      ]
+    },
+    {
+      "start": 7.00,
+      "end": 9.00,
+      "bg": {"type": "radial_rays", "c1": [255, 226, 72], "c2": [255, 192, 32], "n_rays": 20, "speed": 0.5, "sparkles": true},
+      "layers": [
+        {"src": "prop_hero_item.png", "x": 0.50, "y": 0.47, "width": 680, "anim": "zoom_in", "zoom_end": 1.18}
+      ]
+    },
+    {
+      "start": 9.00,
+      "end": 11.20,
+      "bg": {"type": "image", "src": "bg_shop.jpg"},
+      "banner": {"text": "20", "style": "price_gold", "y": 0.22},
+      "layers": [
+        {"src": "char_vendor_idle.png", "x": 0.50, "y": 0.53, "width": 560, "anim": "talk"}
+      ]
+    },
+    {
+      "start": 11.20,
+      "end": 13.00,
+      "bg": {"type": "radial_rays", "c1": [118, 214, 255], "c2": [52, 162, 238], "n_rays": 24, "speed": 1.4},
+      "banner": {"text": "8", "style": "price_blue", "y": 0.20},
+      "layers": [
+        {"src": "char_vendor_cry.png", "x": 0.50, "y": 0.55, "width": 820, "anim": "shake", "intensity": 14}
+      ]
+    },
+    {
+      "start": 13.00,
+      "end": 20.00,
+      "bg": {"type": "gold_sparkle"},
+      "layers": [
+        {
+          "anim": "wipe_sequence",
+          "x": 0.50,
+          "y": 0.46,
+          "width": 780,
+          "steps": [
+            {"src": "item_step1.png", "start": 13.00, "mode": "bob"},
+            {"src": "item_step2.png", "start": 15.20, "mode": "wipe_up", "dur": 0.90},
+            {"src": "item_step3.png", "start": 17.50, "mode": "brush_wipe", "dur": 1.60, "tool_src": "prop_spoon.png"}
+          ]
+        }
+      ]
+    },
+    {
+      "start": 20.00,
+      "end": 22.00,
+      "bg": {"type": "galaxy"},
+      "show_watermark": true,
+      "layers": [
+        {"src": "char_host.png", "x": 0.50, "y": 0.47, "width": 680, "anim": "talk", "pop": true}
+      ]
+    }
+  ]
+}

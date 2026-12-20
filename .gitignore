@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local working assets & rendered outputs
+work_assets/
+output/
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.zip
+preview_qa*.jpg
+check_cutouts*.jpg
+
+# Secrets
+.env
+*.env
