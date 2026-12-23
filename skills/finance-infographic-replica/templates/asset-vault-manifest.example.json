@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-23T00:00:00",
+  "assets": [
+    {
+      "name": "prop_car.png",
+      "category": "props",
+      "path": "props/prop_car.png",
+      "tags": ["汽车", "小汽车", "新能源", "制造业", "消费品"],
+      "notes": "纯黑底生成的银色四门轿车 3/4 视角透明 PNG"
+    },
+    {
+      "name": "prop_factory.png",
+      "category": "props",
+      "path": "props/prop_factory.png",
+      "tags": ["工厂", "制造", "生产环节", "工业", "产能"],
+      "notes": "纯黑底生成的微缩工业厂房透明 PNG"
+    },
+    {
+      "name": "prop_cash_big.png",
+      "category": "props",
+      "path": "props/prop_cash_big.png",
+      "tags": ["钞票", "现金", "财政", "利润", "收入", "大额资金"],
+      "notes": "厚叠人民币透明 PNG"
+    },
+    {
+      "name": "broll_overwork.jpg",
+      "category": "broll",
+      "path": "broll/broll_overwork.jpg",
+      "tags": ["加班", "内卷", "职场压力", "打工人", "疲惫"],
+      "notes": "9:16 暗暖色调办公室加班氛围空镜"
+    },
+    {
+      "name": "bgm_intro.mp3",
+      "category": "bgm",
+      "path": "audio/bgm/bgm_intro.mp3",
+      "tags": ["开场", "拨弦", "悬疑", "钩子", "pizzicato"],
+      "notes": "免费商用开场拨弦模板曲（-16 LUFS）"
+    },
+    {
+      "name": "bgm_body.mp3",
+      "category": "bgm",
+      "path": "audio/bgm/bgm_body.mp3",
+      "tags": ["正文", "铺底", "现代律动", "纪录片", "groove"],
+      "notes": "免费商用正文律动模板曲（-16 LUFS）"
+    }
+  ]
+}

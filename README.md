@@ -11,7 +11,8 @@
 | 序号 | Skill 名称 | 风格特点 | 适用题材 | 状态 |
 | :---: | :--- | :--- | :--- | :---: |
 | 01 | [`skills/light-comic-replica`](./skills/light-comic-replica) | 极简扁平大头 Q 版角色 + 油亮厚涂道具反差 + 音量驱动动嘴 + 程序化动态底板 + 连环擦除拆解 | 美食科普、历史趣闻、反诈避坑、职场吐槽、生活冷知识 | ✅ 已发布 |
-| 02 | 筹备中 | 待下期拆解风格上线 | — | 🚧 规划中 |
+| 02 | [`skills/finance-infographic-replica`](./skills/finance-infographic-replica) | 撕纸报纸 Hook + 暗黑红晕网格信息图 + 写实 3D 微缩道具 + 5 态原生嘴虚拟主播 + 迪士尼 12 法则 Remotion 运镜 + 共享素材库复用 | 宏观财经、政策解读、商业剖析、行业趋势、深度科普 | ✅ 已发布 |
+| 03 | 筹备中 | 待下期拆解风格上线 | — | 🚧 规划中 |
 
 ---
 
@@ -23,14 +24,20 @@ ai-video-style-skills/
 ├── LICENSE
 ├── .gitignore
 └── skills/
-    └── light-comic-replica/
-        ├── SKILL.md                    # Agent 标准执行规范与提示词模板
-        ├── README.md                   # 豆包工作 / 本地 Agent 上手说明
-        ├── scripts/
-        │   ├── extract_alpha.py        # 轮廓封口泛洪去白底工具
-        │   └── render_engine.py        # 通用 JSON 驱动 1080×1920 25fps 渲染引擎
-        └── examples/
-            └── example_timeline.json   # 通用配置范例（无第三方素材依赖）
+    ├── light-comic-replica/            # 第 01 期：轻漫科普风格（Python 渲染引擎）
+    │   ├── SKILL.md
+    │   ├── README.md
+    │   ├── scripts/
+    │   └── examples/
+    └── finance-infographic-replica/    # 第 02 期：财经信息图口播风格（Remotion 动效引擎）
+        ├── SKILL.md                    # A/B-roll 硬切换规则、标准提示词、Asset Vault 复用流
+        ├── README.md                   # 上手指南与独立素材库配置说明
+        ├── references/
+        │   └── disney_12_principles_remotion.md  # 迪士尼动画 12 法则 × Remotion 参数速查
+        ├── scripts/                    # 抠图 / 主播自动对齐 / 5 态口型提取 / 提速 / SFX / 素材库管理
+        └── templates/
+            ├── asset-vault-manifest.example.json
+            └── remotion-kit/           # 通用 Remotion 动效原语与信息图/虚拟主播组件
 ```
 
 ---
